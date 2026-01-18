@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. R Ahshan Ahmed | Portfolio</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #8d5b3e; 
+            --dark-brown: #4a2c1d;
+            --bg-tan: #fdf8f5;
+            --text: #2d1a12;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background-color: var(--bg-tan); color: var(--text); overflow-x: hidden; }
+
+        #bg-canvas {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1; opacity: 0.3;
+        }
+
+        nav {
+            background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px);
+            padding: 1rem 10%; display: flex; justify-content: space-between;
+            align-items: center; position: fixed; width: 100%; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 1.3rem; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { text-decoration: none; color: var(--text); font-weight: 600; font-size: 0.9rem; }
+
+        #home {
+            height: 100vh; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; text-align: center;
+            padding: 0 10%;
+        }
+        .profile-img {
+            width: 180px; height: 180px; border-radius: 50%;
+            border: 8px solid white; box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 2rem; object-fit: cover;
+            background: #eee;
+        }
+        #home h1 { font-size: 3.5rem; color: var(--dark-brown); margin-bottom: 0.5rem; }
+        #home p { font-size: 1.2rem; color: var(--primary); font-weight: 500; }
+
+        section { padding: 80px 10%; }
+        h2 { font-size: 2rem; color: var(--dark-brown); margin-bottom: 2rem; position: relative; }
+        h2::after { content: ''; display: block; width: 50px; height: 4px; background: var(--primary); margin-top: 10px; }
+
+        .info-container { display: grid; grid-template-columns: 1fr 2fr; gap: 4rem; }
+        .sidebar-info { background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); height: fit-content; }
+        .sidebar-info h3 { margin: 1.5rem 0 0.5rem; color: var(--primary); font-size: 1rem; text-transform: uppercase; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        .sidebar-info p, .sidebar-info li { font-size: 0.95rem; margin-bottom: 8px; list-style: none; }
+
+        .timeline-item { margin-bottom: 2.5rem; position: relative; padding-left: 20px; border-left: 2px solid var(--primary); }
+        .timeline-item h3 { color: var(--primary); margin-bottom: 5px; }
+        .timeline-item .date { font-weight: bold; color: #888; font-size: 0.9rem; display: block; margin-bottom: 5px; }
+        .timeline-item ul { margin-top: 10px; padding-left: 15px; }
+        .timeline-item li { font-size: 0.95rem; margin-bottom: 8px; color: #555; }
+
+        .stars { color: var(--primary); letter-spacing: 2px; }
+
+        footer { text-align: center; padding: 3rem; background: var(--dark-brown); color: white; }
+        .creator-tag { color: #d69e7b; font-weight: bold; margin-top: 10px; display: block; font-size: 0.85rem; }
+
+        @media (max-width: 900px) {
+            .info-container { grid-template-columns: 1fr; }
+            #home h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <nav>
+        <div class="logo">AHSHAN AHMED</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Profile</a></li>
+            <li><a href="#experience">Experience</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <img src="WhatsApp Image 2026-01-18 at 5.19.46 PM.jpeg" alt="M. R Ahshan Ahmed" class="profile-img" data-aos="zoom-in">
+        <h1 data-aos="fade-up">M. R Ahshan Ahmed</h1>
+        <p data-aos="fade-up" data-aos-delay="200">Computer Learning Student & Teaching Intern</p>
+    </section>
+
+    <section id="about">
+        <div class="info-container">
+            <div class="sidebar-info" data-aos="fade-right">
+                <h2>Contact</h2>
+                <p><i class="fas fa-phone"></i> +94 775921392</p>
+                <p><i class="fas fa-envelope"></i> riyasahshan383@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Main Street, Kalpitiya</p>
+
+                <h3>Skills</h3>
+                <ul>
+                    <li>• Creativity</li>
+                    <li>• Class Room Management</li>
+                    <li>• Leaderships</li>
+                    <li>• Photography Skills</li>
+                </ul>
+
+                <h3>Languages</h3>
+                <p>Tamil: <span class="stars">★★★★</span></p>
+                <p>English: <span class="stars">★★★</span></p>
+                <p>Sinhala: <span class="stars">★★</span></p>
+
+                <h3>Reference</h3>
+                <p><strong>M. S. M SAJAN</strong></p>
+                <p>Kalpitiya Youth Club President</p>
+                <p>+94729470390</p>
+            </div>
+
+            <div data-aos="fade-left">
+                <h2>About Me</h2>
+                <p style="margin-bottom: 2rem; line-height: 1.8;">Motivated and enthusiastic computer learning student with a basic to intermediate understanding of computer applications, MS Office, internet usage, and digital tools. Quick learner with strong interest in developing technical skills, problem-solving abilities, and practical knowledge in IT. Committed to continuous learning and ready to contribute positively in a learning or work environment.</p>
+
+                <h2>Education</h2>
+                <div class="timeline-item">
+                    <span class="date">2024 - 2025</span>
+                    <h3>O/L Completed</h3>
+                    <p>Kurin jipitiya Muslim Maha Vidiyalaya</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">2025</span>
+                    <h3>Diploma in Intro to IT & Computer Application Assistant</h3>
+                    <p>Sedo Nenasala Study Center</p>
+                </div>
+
+                <h2>Work Experience</h2>
+                <div class="timeline-item">
+                    <span class="date">2025</span>
+                    <h3>Teaching Intern</h3>
+                    <p><strong>Al-Aqsa National School, Kalpitiya</strong></p>
+                    <ul>
+                        <li>Performed computer-based work for academic and administrative tasks.</li>
+                        <li>Used MS Office applications (MS Word, MS Excel, MS PowerPoint).</li>
+                        <li>Assisted with internet and basic network-related work, including email, online research, and file handling.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="date">2025</span>
+                    <h3>Computer & Office Assistant (Volunteer/Project Support)</h3>
+                    <p><strong>Sedo Srilanka</strong></p>
+                    <ul>
+                        <li>Performed computer and office-related work.</li>
+                        <li>Prepared documents, reports, and records using MS Office.</li>
+                        <li>Handled internet-based tasks such as emails, online forms, and data collection.</li>
+                        <li>Assisted with basic IT and networking-related activities.</li>
+                        <li>Supported project documentation and digital record management.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 M. R Ahshan Ahmed. All Rights Reserved.</p>
+        <span class="creator-tag">Created by: Afrath (MATRIX 💢)</span>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function init() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            particles = [];
+            for(let i=0; i<60; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4
+                });
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0,0, canvas.width, canvas.height);
+            ctx.fillStyle = "#8d5b3e";
+            particles.forEach(p => {
+                p.x += p.vx; p.y += p.vy;
+                if(p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if(p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, 1.5, 0, Math.PI*2);
+                ctx.fill();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', init);
+        init();
+        animate();
+    </script>
+</body>
+</html>
